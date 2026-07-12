@@ -1,0 +1,8 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+const { title, intro, image, bullets } = Astro.props;
+---
+<BaseLayout title={`Revelation Auto Center | ${title}`} description={intro}>
+  <section class="service-hero"><div class="container"><div class="banner"><img src={image} alt={title} width="1400" height="900" loading="eager" /><div class="overlay"><span class="chip">Premium Los Angeles service</span><h1 style="font-size:clamp(2.4rem,5vw,4.4rem);margin:.8rem 0">{title}</h1><p style="max-width:58ch;color:#e2e8f0">{intro}</p></div></div></div></section>
+  <section><div class="container cols-2 grid"><div class="panel"><span class="eyebrow">Why clients book</span><h2>Luxury-grade process without generic body shop friction.</h2><ul class="clean">{bullets.map((item) => <li>{item}</li>)}</ul></div><div class="panel"><span class="eyebrow">Fast action</span><h2>Start with a photo estimate or direct call.</h2><p>Revelation Auto Center guides each request through a structured intake tuned for the chosen service path, helping owners in Beverly Hills, Santa Monica, Malibu, and Culver City move quickly from damage discovery to estimate review.</p><div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1rem"><a class="btn" href="/#estimate">Instant Photo Estimate</a><a class="btn btn-secondary" href="tel:+18182163687">Call the shop</a></div></div></div></section>
+</BaseLayout>

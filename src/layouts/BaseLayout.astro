@@ -1,0 +1,24 @@
+---
+const { title = "Revelation Auto Center", description = "Luxury collision repair and premium auto body craftsmanship in Los Angeles." } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header"><div class="container nav"><a class="brand" href="/"><span class="logo">R</span><span>Revelation Auto Center</span></a><nav class="nav-links" aria-label="Primary"><a href="/#services">Services</a><a href="/#damage-map">Damage Map</a><a href="/#estimate">Estimate</a><a href="/#gallery">Results</a><a href="/#contact">Contact</a></nav><a class="btn" href="/#estimate">Instant Photo Estimate</a></div></header>
+    <main><slot /></main>
+    <footer class="footer"><div class="container" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap"><p>Revelation Auto Center · 18137 Lull St Unit A · Los Angeles auto body craftsmanship for Beverly Hills, Santa Monica, Malibu, and Culver City.</p><p><a href="tel:+18182163687">1(818) 216 - 3687</a> · <a href="mailto:Revelationautocenter@yahoo.com">Revelationautocenter@yahoo.com</a></p></div></footer>
+  </body>
+</html>
