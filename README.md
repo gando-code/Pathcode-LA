@@ -1,20 +1,23 @@
-# Revelation Auto Center
+# PathCode LA — Open Opportunity Commons
 
-Premium Los Angeles auto body platform built with Astro, a premium obsidian/neon-mint CSS layer, Deno, and a Roc-to-WebAssembly routing module.
+Talent doesn't live in one zip code. Opportunity shouldn't either.
 
-## Local development
-- `npm install`
-- `npm run build`
-- `deno run --allow-net --allow-read main.ts`
+PathCode LA is an IFERS-fiscally-sponsored initiative preparing free foundational IT, cybersecurity, cloud and responsible AI education for underserved Los Angeles residents. Fiscal sponsorship and funding approval are reported by project leadership; funds received and specific award terms are not represented here.
 
-## Files
-- `src/pages/` Astro routes including all 9 service pages
-- `public/assets/styles.css` premium dark LA aesthetic
-- `main.roc` Roc routing and checklist logic
-- `main.ts` secure Deno server using `Deno.serve`
-- `la_auto_router.wasm` placeholder wasm artifact for repository structure
+## Status
+Pre-pilot: proposed 20 learners, 12 weeks, subject to staffing, resources and safety readiness. No accreditation, job placement or partner commitments are implied.
 
-## Roc build target
-`roc build --target=wasm32-unknown-unknown main.roc`
+## Mission
+Accessible education, practical portfolios, volunteer mentorship, digital inclusion, community resilience and verified career pathways.
 
-Replace the placeholder `la_auto_router.wasm` with the compiled Roc binary before production deployment.
+## Repository restoration
+The previous unrelated automotive implementation is preserved on `archive/pre-pathcode-restoration`. Legacy application files on main are not PathCode software and must not be deployed as such. A clean implementation and reviewed curriculum are planned.
+
+## Participate
+We welcome bounded curriculum review, accessibility testing, technical mentorship, donated equipment and institutional collaboration. Do not submit private learner or donor information to this public repository.
+
+## Sponsorship
+Contact project leadership for IFERS-approved contribution arrangements. No equity or investment returns are offered.
+
+## Safety and openness
+Authorized defensive labs only; learner-controlled portfolios; human-reviewed assessment; proposed open licensing subject to rights review.
